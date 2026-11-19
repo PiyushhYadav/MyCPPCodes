@@ -4,7 +4,7 @@ using namespace std;
 int fact(int x){
     //base case
     if(x<=1){
-        return x;
+        return 1;
     }
     else{
         return x * fact(x-1);
