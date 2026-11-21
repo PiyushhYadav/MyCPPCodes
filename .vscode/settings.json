@@ -1,5 +1,4 @@
 {
-  "clangd.arguments": [],
   "editor.tabSize": 4,
   "editor.wordWrap": "on",
   "C_Cpp.default.compilerPath": "C:/Users/ypiyu/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe",
@@ -8,5 +7,22 @@
     "PATH": "C:\\Users\\ypiyu\\AppData\\Local\\Microsoft\\WinGet\\Packages\\BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe\\mingw64\\bin;${env:PATH}"
   },
   "C_Cpp.codeAnalysis.clangTidy.enabled": false,
-  "C_Cpp.codeAnalysis.runAutomatically": false
+  "C_Cpp.codeAnalysis.runAutomatically": false,
+  "clangd.arguments": [
+    "--query-driver=C:/Users/ypiyu/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/g++.exe",
+    "--function-arg-placeholders=false"
+  ],
+  "editor.quickSuggestions": {
+    "other": "off",
+    "comments": "off",
+    "strings": "off"
+  },
+  "editor.suggestOnTriggerCharacters": false,
+  "editor.parameterHints.enabled": false,
+  "editor.snippetSuggestions": "none",
+  "editor.acceptSuggestionOnEnter": "off",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "editor.wordBasedSuggestions": "off",
+  "editor.inlineSuggest.enabled": false,
+  "editor.inlineSuggest.showToolbar": "never"
 }
