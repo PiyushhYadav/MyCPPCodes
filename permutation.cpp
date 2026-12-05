@@ -18,9 +18,10 @@ void solve(){
     sort(arr2,arr2+n);
 
     for(int i=0;i<n;i++){
-        if(arr1[i]!=arr2[i])
+        if(arr1[i]!=arr2[i]){
             isEqual=false;
             break;
+        }
     }
     if(isEqual)
         cout<<"yes";
