@@ -24,5 +24,12 @@
   "editor.acceptSuggestionOnCommitCharacter": false,
   "editor.wordBasedSuggestions": "off",
   "editor.inlineSuggest.enabled": false,
-  "editor.inlineSuggest.showToolbar": "never"
+  "editor.inlineSuggest.showToolbar": "never",
+  "errorLens.onSave": true,
+  "errorLens.delay": 3000,
+  "errorLens.enabledDiagnosticLevels": [
+    "error"
+  ],
+  "files.autoSaveDelay": 3500,
+  "editor.lightbulb.enabled": "off"
 }
